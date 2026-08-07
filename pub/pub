@@ -1248,6 +1248,7 @@ _pub() {
     _source_tmp_dir \
     _msg=() \
     _oldpwd
+  _source_tmp_dir=""
   shift \
     29
   _packages=(

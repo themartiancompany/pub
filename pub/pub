@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: AGPL-3.0
 
 #    ----------------------------------------------------------------------
-#    Copyright © 2024, 2025  Pellegrino Prevete
+#    Copyright © 2024, 2025, 2026  Pellegrino Prevete
 #
 #    All rights reserved
 #    ----------------------------------------------------------------------
@@ -223,7 +223,7 @@ _fur_repo_clean() {
     _pkgs < \
     <(find \
         "${_dir}" \
-	"${_find_opts[@]}" 2>/dev/null || \
+        "${_find_opts[@]}" 2>/dev/null || \
       true)
   _msg_info \
     "removing packages and signatures '${_pkgs[*]}'"
@@ -309,7 +309,7 @@ _lur_binary_package_get() {
           "{}" ';')
   )
   _msg_info \
-    "found packages ${_binary_pkgs[*]}"
+    "Found packages ${_binary_pkgs[*]}."
   cd \
     "${_oldpwd}"
 }

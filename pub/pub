@@ -1296,9 +1296,16 @@ _pub() {
             "Found no sources for package"
             "'${_pkg}' in repo '${_repo_dir}/lur'."
           )
-          _msg_error \
-            "${_msg[*]}" \
-            1
+	  if (( "${#_packages[@]}" < 2 )) && \
+             [[ "${_target_uri}" != "" ]]; then
+            _msg_warning \
+              "${_msg[*]}" \
+              1
+          else
+            _msg_error \
+              "${_msg[*]}" \
+              1
+          fi
 	else
           _source_tmp_dir_setup
 	  _source_prepare \

@@ -223,10 +223,15 @@ _fur_repo_clean() {
     _pkgs < \
     <(find \
         "${_dir}" \
-        "${_find_opts[@]}" 2>/dev/null || \
+        "${_find_opts[@]}" \
+	2>"/dev/null" || \
       true)
+  _msg=(
+    "Removing packages"
+    "and signatures '${_pkgs[*]}'."
+  )
   _msg_info \
-    "removing packages and signatures '${_pkgs[*]}'"
+    "${_msg[*]}"
   rm \
     -rf \
     "${_pkgs[@]}" || \
@@ -237,9 +242,9 @@ _fur_get() {
   local \
    _dir="${1}" \
    _platform="${2}" \
+   _msg=() \
    _oldpwd
-  _oldpwd="$(
-    pwd)"
+  _oldpwd="${PWD}"
   cd \
     "${_dir}"
   "_fur_get_opts" \
@@ -255,8 +260,12 @@ _fur_get() {
     )
   fi || \
     true
+  _msg=(
+    "Running 'fur' with"
+    "options '${_get_opts[*]}'."
+  )
   _msg_info \
-    "Running fur with ${_get_opts[*]}"
+    "${_msg[*]}"
   "${_get_cmd}" \
     "${_get_opts[@]}" \
     "${_pkg}" || \
@@ -273,9 +282,9 @@ _lur_binary_package_get() {
   local \
     _dir="${1}" \
     _platform="${2}" \
+    _msg=() \
    _oldpwd
-  _oldpwd="$(
-    pwd)"
+  _oldpwd="${PWD}"
   cd \
     "${_dir}"
   "_lur_get_opts" \
@@ -291,8 +300,12 @@ _lur_binary_package_get() {
     )
   fi || \
     true
+  _msg=(
+   "Running 'lur'"
+   "with options '${_get_opts[*]}'."
+  )
   _msg_info \
-   "Running lur with ${_get_opts[*]}."
+   "${_msg[*]}"
   "${_get_cmd}" \
       "${_get_opts[@]}" \
       "${_pkg}" || \
@@ -308,8 +321,12 @@ _lur_binary_package_get() {
         echo \
           "{}" ';')
   )
+  _msg=(
+    "Found packages"
+    "${_binary_pkgs[*]}."
+  )
   _msg_info \
-    "Found packages ${_binary_pkgs[*]}."
+    "${_msg[*]}"
   cd \
     "${_oldpwd}"
 }
@@ -320,7 +337,7 @@ _pkgs_find() {
     _find_opts=() \
     _msg=()
   _msg=(
-    "looking for packages"
+    "Looking for packages"
     "in '${_dir}'."
   )
   _msg_info \
@@ -1364,8 +1381,11 @@ _key_latest_select() {
       "${_msg[*]}" \
       1
   fi
+  _msg=(
+    "Selecting key '${_keys_sorted[-1]}'."
+  )
   _msg_info \
-    "selecting key '${_keys_sorted[-1]}'"
+    "${_msg[*]}"
   _fingerprint="$(
     gpg-key-info \
       -o \
@@ -1377,7 +1397,7 @@ _key_git_select() {
   local \
     _msg=()
   _msg=(
-    "using default git signing key"
+    "Using default git signing key."
   )
   _msg_info \
     "${_msg[*]}"

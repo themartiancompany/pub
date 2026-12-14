@@ -24,11 +24,13 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
+
 # Pub
 
 [Ur](
   https://github.com/themartiancompany/ur)
 reference publishing tool.
+
 
 ##  Installation
 
@@ -87,16 +89,17 @@ Javascript port initial builds are available on the
 [NPM](
   https://npmjs.com/package/publishing-program).
 
+
 ### Documentation
 
-Ur application store documentation in HTML format,
-also containing information about the `pub`,
+Ur application store documentation in HTML format
 can be consulted on the
 [`ur-docs`](
   https://github.com/themartiancompany/ur-docs)
 repository's
 [Github Pages](
   https://themartiancompany.github.io/ur-docs).
+
 
 #### Manuals
 

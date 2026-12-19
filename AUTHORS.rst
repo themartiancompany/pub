@@ -27,9 +27,9 @@
    If not, see <https://www.gnu.org/licenses/>.
 
 
-====================================================================================================================================
-Pub Ur application store reference publishing program authors
-====================================================================================================================================
+===================================================================================
+EVM Wallet authors
+===================================================================================
 
 * Pellegrino Prevete
 
@@ -43,6 +43,7 @@ Pub Ur application store reference publishing program authors
   * e-mail: `truocolo@aol.com <mailto:truocolo@aol.com>`_
 
 
-The *pub* publishing program
-is released under the terms of the
+`EVM Wallet homepage <https://evm-wallet.humaninstrumentalityproject.org>`_
+
+EVM Wallet is released under the terms of the
 GNU Affero General Public License version 3.

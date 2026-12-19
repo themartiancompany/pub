@@ -34,7 +34,7 @@ reference publishing tool.
 
 ##  Installation
 
-The progams in this repository can be installed
+The pub can be installed
 from source using GNU Make:
 
 ```bash

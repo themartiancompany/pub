@@ -28,7 +28,7 @@
 # Pub
 
 [Ur](
-  https://github.com/themartiancompany/ur)
+  https://ur.humaninstrumentalityproject.org)
 reference publishing tool.
 
 
@@ -50,7 +50,7 @@ but you can also run it standalone.
 
 The
 [universal build recipe](
-  https://themartiancompany.github.io/ur-docs/UniversalRecipes.md),
+  https://ur.docs.humaninstrumentalityproject.org/UniversalRecipes.md),
 seamlessly compatible with all
 [pacman](
   https://man.archlinux.org/man/pacman.8.en)
@@ -76,7 +76,7 @@ ur \
 
 The universal recipe can be built with
 [reallymakepkg](
-  https://github.com/themartiancompany/reallymakepkg)
+  https://reallymakepkg.humaninstrumentalityproject.org)
 and depending on the OS platform even using the standard
 [makepkg](
   https://man.archlinux.org/man/makepkg.8.en).
@@ -88,6 +88,11 @@ suggest consulting the universal build recipe.
 Javascript port initial builds are available on the
 [NPM](
   https://npmjs.com/package/publishing-program).
+
+A mirror of the source code is published on
+The Martian Company's Github namespace on
+[`themartiancompany/pub`](
+  https://github.com/themartiancompany/pub).
 
 
 ### Documentation
@@ -112,10 +117,15 @@ man \
   pub
 ```
 
-The program manuals can be browsed in HTML format on the
+The program manuals can be browsed in HTML format on
+[`pub.man.humaninstrumentalityproject.org`](
+  https://pub.man.humaninstrumentalityproject.org).
+
+A mirror of the
 [`man`](
   https://github.com/themartiancompany/pub-man)
-submodule repository
+submodule repository containing manuals' source
+code is on The Martian Company's
 [Github Pages](
   https://themartiancompany.github.io/pub-man). 
 
@@ -123,5 +133,6 @@ submodule repository
 ## License
 
 The `pub` Ur application store publishing program
-is released by Pellegrino Prevete under the
-GNU Affero General Public License version 3.
+is released by Pellegrino Prevete under the terms of the
+[GNU Affero General Public License version 3](
+  COPYNG).

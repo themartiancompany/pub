@@ -86,6 +86,13 @@ _CLEAN_TARGETS_ALL:=\
 _PUBLISH_TARGETS:=\
   gh-pages \
   publish-gh-pages
+_INSTALL_TARGETS:=\
+  install-doc \
+  install-man
+  install-$(_PROJECT)
+_INSTALL_TARGETS_ALL:=\
+  $(_INSTALL_TARGETS) \
+  install
 _UNINSTALL_TARGETS:=\
   uninstall-man
 _UNINSTALL_TARGETS_ALL:=\
@@ -322,4 +329,4 @@ publish-gh-pages:
 	    "origin-$(_GITHUB_NS)" \
 	    "gh-pages";
 
-.PHONY: check gh-pages install install-doc install-$(_PROJECT) man publish-gh-pages shellcheck
+.PHONY: $(_PHONY_TARGETS)
